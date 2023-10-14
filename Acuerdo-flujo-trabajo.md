@@ -16,7 +16,7 @@
 |------------- |--------------------|
 |main           | Es la rama principal, del proyecto, tiene la linea base|
 |develop           | Es la rama con el codigo que finalizo desarrollo pero aun no se promueve a producción|
-|feature/****           | Es la convención para las ramas que tendrán como fin implementar una funcionalidad|
+|feature/****           | Es la convención para las ramas que tendrán como fin implementar una funcionalidad se mezcla a la rama develop|
 |fix/****           | Es la convención para las ramas que tendrán como fin arreglar un bug encontrado en la rama main|
 
 ####  Acuerdos
